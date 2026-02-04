@@ -1,0 +1,49 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Models (large files - re-download as needed)
+models/
+
+# Training outputs (checkpoints, adapters)
+output/
+checkpoints/
+runs/
+
+# Datasets (re-download with prepare_data.py)
+data/
+
+# Evaluation results (regenerate with evaluate.py)
+*_results.csv
+*_results.json
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+*.ipynb_meta
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Distribution
+dist/
+build/
+*.egg-info/

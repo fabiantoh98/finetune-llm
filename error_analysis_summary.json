@@ -1,0 +1,69 @@
+{
+  "total_analyzed": 200,
+  "mean_bleu": 98.99910176590173,
+  "syntax_correct_rate": 0.885,
+  "exact_match_rate": 0.89,
+  "failure_rate": 0.0,
+  "category_stats": {
+    "BLEU Mean": {
+      "string": 100.0,
+      "output": 100.0,
+      "loop": 99.7,
+      "math": 99.63,
+      "function": 99.62,
+      "file_io": 99.29,
+      "other": 99.03,
+      "algorithm": 98.76,
+      "data_structure": 98.63,
+      "class": 96.8
+    },
+    "BLEU Std": {
+      "string": 0.0,
+      "output": 0.0,
+      "loop": 0.95,
+      "math": 1.51,
+      "function": 1.64,
+      "file_io": 1.9,
+      "other": 3.52,
+      "algorithm": 3.97,
+      "data_structure": 4.64,
+      "class": 8.71
+    },
+    "Count": {
+      "string": 11,
+      "output": 5,
+      "loop": 10,
+      "math": 17,
+      "function": 37,
+      "file_io": 22,
+      "other": 28,
+      "algorithm": 16,
+      "data_structure": 32,
+      "class": 22
+    },
+    "Syntax %": {
+      "string": 100.0,
+      "output": 100.0,
+      "loop": 90.0,
+      "math": 100.0,
+      "function": 84.0,
+      "file_io": 82.0,
+      "other": 82.0,
+      "algorithm": 94.0,
+      "data_structure": 97.0,
+      "class": 77.0
+    },
+    "Exact %": {
+      "string": 100.0,
+      "output": 100.0,
+      "loop": 90.0,
+      "math": 94.0,
+      "function": 92.0,
+      "file_io": 82.0,
+      "other": 89.0,
+      "algorithm": 88.0,
+      "data_structure": 88.0,
+      "class": 82.0
+    }
+  }
+}
